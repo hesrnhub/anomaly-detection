@@ -1,0 +1,13 @@
+scenario,friedman_p,best_algo,compared_to,wilcoxon_p,significant_005
+duplicate_6,0.0,RandomForest,IForest,0.000977,True
+duplicate_6,0.0,RandomForest,OCSVM,0.000977,True
+duplicate_6,0.0,RandomForest,ECOD,0.000488,True
+duplicate_6,0.0,RandomForest,XGBOD,0.000977,True
+duplicate_6,0.0,RandomForest,XGBoost,0.30127,False
+noise_0.5,0.0,RandomForest,IForest,0.001465,True
+noise_0.5,0.0,RandomForest,OCSVM,0.000977,True
+noise_0.5,0.0,RandomForest,ECOD,0.000488,True
+noise_0.5,0.0,RandomForest,XGBOD,0.003418,True
+noise_0.5,0.0,RandomForest,XGBoost,0.518555,False
+label_flip_0.5,0.338465,XGBoost,XGBOD,0.733398,False
+label_flip_0.5,0.338465,XGBoost,RandomForest,0.17627,False
